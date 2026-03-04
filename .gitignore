@@ -1,0 +1,33 @@
+# ── Dataset images (large binary files > 50 MB) ──────────────────────────────
+Dataset/
+
+# ── Model weights & saved artefacts ─────────────────────────────────────────
+*.pth
+capstone_saves/
+
+# ── Python cache ─────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ── Jupyter checkpoints ───────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Environment files ─────────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+
+# ── OS artefacts ──────────────────────────────────────────────────────────────
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Archives ──────────────────────────────────────────────────────────────────
+*.zip
+*.tar.gz
+*.tar.bz2
+*.rar
+*.7z
